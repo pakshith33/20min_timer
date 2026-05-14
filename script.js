@@ -62,7 +62,7 @@ function initializeAudio() {
   audioUnlocked = true;
 }
 
-function buzz(duration = 0.25, frequency = 880) {
+function buzz(duration = 2.0, frequency = 880) {
   if (!audioContext) {
     return;
   }
@@ -98,7 +98,7 @@ function finishTimer() {
   elapsedSeconds = totalDurationSeconds;
   remainingSeconds = 0;
   updateDisplay();
-  buzz(0.45, 1040);
+  buzz(5.0, 1040);
   setStatus("Complete: interval cycle finished");
 }
 
