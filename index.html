@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>20-Minute Interval Timer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="timer-app">
+    <h1>20-Minute Interval Timer</h1>
+
+    <section class="timer-card">
+      <p class="label">Current Segment</p>
+      <p id="segmentPosition" class="segment-position">1 / 4</p>
+      <p id="segmentDuration" class="segment-duration">6:30</p>
+
+      <p class="label">Remaining</p>
+      <p id="remainingTime" class="remaining-time">06:30</p>
+
+      <div class="progress-wrap" aria-label="Overall Progress">
+        <div id="overallProgress" class="progress-bar"></div>
+      </div>
+      <p id="elapsedTime" class="elapsed-time">Elapsed: 00:00 / --:--</p>
+    </section>
+
+    <section class="controls" aria-label="Timer Controls">
+      <button id="startButton" type="button">Start</button>
+      <button id="pauseButton" type="button">Pause</button>
+      <button id="resetButton" type="button">Reset</button>
+    </section>
+
+    <p id="statusText" class="status-text" aria-live="polite">Ready to start</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
